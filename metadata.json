@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of CollabAI - Intelligent Brand-Creator Matching",
+  "description": "A high-end collaboration platform using Gemini AI to bridge the gap between brands and content creators with deep audience alignment and content style matching.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
